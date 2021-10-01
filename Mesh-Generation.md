@@ -6,4 +6,5 @@ Before I start generating the planet mesh. I will have to decide what kind of sp
 
 # References
 [Cajaraville, O. S. (2019, May 19), Medium - Four Ways to Create a Mesh for a Sphere](https://medium.com/@oscarsc/four-ways-to-create-a-mesh-for-a-sphere-d7956b825db4)
+
 [Flick, J., Cat Like Coding](https://catlikecoding.com/unity/tutorials/cube-sphere/)
