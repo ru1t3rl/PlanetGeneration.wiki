@@ -3,6 +3,9 @@ Before I start generating the planet mesh. I will have to decide what kind of sp
 
 ![Visualization of the surface distance error](https://miro.medium.com/max/1024/1*9cp6RM7HroFAoHr7sBY-hQ.jpeg)
 
+# Noise <a name="Noise"/>
+https://medium.com/nerd-for-tech/making-a-seamless-perlin-noise-in-c-4cfc12a90f93
+https://code2d.wordpress.com/2020/07/21/perlin-noise/
 
 # References
 [Cajaraville, O. S. (2019, May 19), Medium - Four Ways to Create a Mesh for a Sphere](https://medium.com/@oscarsc/four-ways-to-create-a-mesh-for-a-sphere-d7956b825db4)
