@@ -1,5 +1,5 @@
-
-
+# Research <a name="Research"/>
+Most planets have different layers/soil types. The type of soil is mostly depend on the altitude.
 
 # Development <a name="Development"/>
 
